@@ -1,0 +1,47 @@
+{
+	"profiles": [
+		{
+			"name": "Nvim Go",
+			"commandline": "\"%ProgramFiles%\\Neovim\\bin\\nvim.exe\"",
+			"startingDirectory": "%USERPROFILE%\\Desktop",
+			"colorScheme": "Osaka Vivid",
+			"font": { "face": "JetBrainsMono NF", "size": 11 },
+			"padding": "8",
+			"cursorShape": "filledBox"
+		},
+		{
+			"name": "Visor Git",
+			"commandline": "\"%ProgramFiles%\\Neovim\\bin\\nvim.exe\" +Repos",
+			"startingDirectory": "%USERPROFILE%\\Desktop",
+			"colorScheme": "Osaka Vivid",
+			"font": { "face": "JetBrainsMono NF", "size": 11 },
+			"padding": "8",
+			"cursorShape": "filledBox"
+		}
+	],
+	"schemes": [
+		{
+			"name": "Osaka Vivid",
+			"background": "#031219",
+			"foreground": "#91A8AA",
+			"cursorColor": "#91A8AA",
+			"selectionBackground": "#124352",
+			"black": "#002831",
+			"red": "#F86265",
+			"green": "#94B109",
+			"yellow": "#D49A0A",
+			"blue": "#529EF9",
+			"purple": "#F8579A",
+			"cyan": "#32B9AA",
+			"white": "#F0EBDC",
+			"brightBlack": "#6E8B95",
+			"brightRed": "#FB5C41",
+			"brightGreen": "#6E8B95",
+			"brightYellow": "#7895A0",
+			"brightBlue": "#91A8AA",
+			"brightPurple": "#8987D3",
+			"brightCyan": "#9FB2B2",
+			"brightWhite": "#FDF7E7"
+		}
+	]
+}
